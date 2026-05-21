@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 <!-- http://localhost:3000/ -->
 # 🏥 MediNest – Medicine E-Commerce Website
 
@@ -62,3 +63,6 @@ src/
 npm install
 npm start
 ```
+=======
+# whole-medinest
+>>>>>>> 4afa4f001d3c745a547493f126d270a8106c6d8d
